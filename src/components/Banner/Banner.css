@@ -1,0 +1,61 @@
+.dashboard-container {
+    display: flex;
+    gap: 20px; 
+    padding: 20px;
+    max-width: 1200px; 
+    width: 100%;
+}
+
+.card {
+    height: 200px;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.card-icon {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.card-icon .material-icons {
+    font-size: 50px;
+}
+
+.card-content {
+    width: 100%;
+}
+
+.card-title {
+    font-size: 16px;
+    color: #C4C4C4;
+    font-weight: 500;
+}
+
+.card-value {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.card-students {
+    background-color: #e6f2ff;
+}
+.card-students .card-title {
+    color: #C4C4C4;
+}
+
+.card-course {
+    background-color: #fcecf4;
+}
+
+.card-payments {
+    background-color: #fffbe6;
+}
+
+.card-payments .card-title {
+    color: #C4C4C4;
+}

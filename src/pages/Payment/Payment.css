@@ -1,0 +1,17 @@
+.container {
+      max-width: 900px;
+      margin: auto;
+      background-color: aliceblue;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }

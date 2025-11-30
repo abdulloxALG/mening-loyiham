@@ -1,0 +1,73 @@
+
+.orabturuvchisi{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: gray;
+}
+
+.urlniki{
+    display: block;
+    margin-bottom: 20px;
+    display: block;
+    padding: 10px 100px;
+    margin-left: 30px;
+    border-color: gray;
+
+}
+
+.firstnameniki{
+    display: block;
+    margin-bottom: 20px;
+    display: block;
+    padding: 10px 100px;
+    margin-left: 30px;
+    border-color: gray;
+}
+
+.emailniki{
+    display: block;
+    margin-bottom: 20px;
+    display: block;
+    padding: 10px 100px;
+    margin-left: 30px;
+    border-color: gray;
+}
+
+.numberniki{
+    display: block;
+    margin-bottom: 20px;
+    display: block;
+    padding: 10px 100px;
+    margin-left: 30px;
+    border-color: gray;
+}
+
+.yanabittanum{
+    display: block;
+    margin-bottom: 20px;
+    display: block;
+    padding: 10px 100px;
+    margin-left: 30px;
+    border-color: gray;
+}
+
+.dateniki{
+    display: block;
+    margin-bottom: 20px;
+    display: block;
+    padding: 10px 125px;
+    margin-left: 30px;
+    border-color: gray;
+}
+
+.sub-btn{
+    width: 400px;
+    height: 30px;
+    border: none;
+    background-color: #FEAF00;
+    cursor: pointer;
+    color: black;
+    border-radius: 10px;
+}

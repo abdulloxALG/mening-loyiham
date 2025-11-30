@@ -1,0 +1,84 @@
+.katta-container {
+  width: 260px;
+  background-color: #F2EAE1;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+}
+
+.heading-three {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.img-wrap {
+  text-align: center;
+}
+
+.imgni-uzi {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.heading-four {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.heading-five {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.zam-container {
+  margin-top: 20px;
+}
+
+.keyingi-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.wraps {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #000;
+  gap: 10px;
+}
+
+.wraps img {
+  width: 18px;
+}
+
+.heading-olti {
+  font-size: 14px;
+}
+
+.logout-wrap {
+  margin-top: 25px;
+}
+
+.logout-wrap a {
+  display: flex;
+  justify-content: space-between;
+  text-decoration: none;
+  background: #f3f3f3;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.logout-heading-olti {
+  font-size: 14px;
+  color: #000;
+}
+
+.logout-img-wrap img {
+  width: 18px;
+}

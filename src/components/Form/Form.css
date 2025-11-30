@@ -1,0 +1,79 @@
+.eng-kattasi{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FEAF00;
+}
+
+.heading-one{
+    text-align: center;
+    padding-top: 19px;
+}
+
+.heading-three{
+    padding-top: 50px;
+    text-align: center;
+    color: #000000;
+}
+
+.paragraph{
+    padding-top: 10px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.forrm{
+    border-radius: 20px;
+    width: 475px;
+    height: 550px;
+    background-color: #FFFFFF;
+}
+
+.email-input{
+    display: block;
+    padding: 10px 100px;
+    border-color: gray;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
+
+.email-label{
+    margin-bottom: 20px;
+    padding-top: 50px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #6C6C6C;
+    display: block;
+    padding-left: 30px;
+}
+
+.password-label{
+    margin-bottom: 20px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #6C6C6C;
+    display: block;
+    padding-left: 30px;
+}
+
+.pass-input{
+    margin-bottom: 20px;
+    display: block;
+    padding: 10px 100px;
+    margin-left: 30px;
+    border-color: gray;
+}
+
+.sign-btn{
+    display: block;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 415px;
+    height: 44px;
+    margin-left: 30px;
+    color: white;
+    border: none;
+    background-color: #FEAF00;
+}

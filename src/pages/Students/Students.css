@@ -1,0 +1,22 @@
+.ikta-knopkani-orovchisi{
+    display: flex;
+    gap: 1000px;
+}
+
+.studentlani-sarlavhasi{
+    color: black;
+    font-family: sans-serif;
+}
+.btn-create{
+    background-color: #FEAF00;
+    color: #FFFFFF;
+    height: 50px;
+    width: 200px;
+    cursor: pointer;
+    border-radius: 4px;
+    border: none;
+}
+
+.btn{
+    cursor: pointer;
+}
