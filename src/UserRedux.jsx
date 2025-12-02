@@ -15,15 +15,20 @@ const userSlice = createSlice({
             state.push(action.payload);
             saveToStorage(state);
         },
+
         updateUser: (state, action) => {
-            const { id, name, email, phene, enrollnumebr, date } = action.payload;
+            const { id, name, email, enroll, date } = action.payload;
             const user = state.find(u => u.id === id);
+
             if (user) {
                 user.name = name;
                 user.email = email;
+                user.date = date;
+                user.enroll = enroll;
                 saveToStorage(state);
             }
         },
+
         deleteUser: (state, action) => {
             const { id } = action.payload;
             const newState = state.filter(u => u.id !== id);
